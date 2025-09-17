@@ -1,0 +1,38 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "roadhazardapp",
+          "appId": "1:982199092557:android:9f500efa4a2ae1d8796304",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "roadhazardapp",
+          "configurations": {
+            "android": "1:982199092557:android:9f500efa4a2ae1d8796304",
+            "web": "1:982199092557:web:6bf2ae54dca58789796304"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix ./functions run lint"
+      ]
+    }
+  ]
+}
